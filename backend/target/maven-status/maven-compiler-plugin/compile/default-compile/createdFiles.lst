@@ -1,0 +1,4 @@
+com\klu\academicportal\AcademicPortalBasicApiApplication.class
+com\klu\academicportal\entity\Student.class
+com\klu\academicportal\repository\StudentRepository.class
+com\klu\academicportal\controller\StudentController.class

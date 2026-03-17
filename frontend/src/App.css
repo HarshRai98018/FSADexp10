@@ -1,0 +1,15 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(120deg, #f5fbff, #eef7ff);
+  color: #1f2937;
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding: 30px 16px;
+}
